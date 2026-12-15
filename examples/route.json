@@ -1,0 +1,11 @@
+{
+  "context": [
+    ["at", "crate 07", "North loading dock"],
+    ["move", {"ref": [0, 1]}, {"ref": [0, 2]}, "Cold storage / Bay 14"],
+    ["at", "crate 08", "Inspection"],
+    ["ask", ["at", {"ref": [0, 1]}, ["hole"]]]
+  ],
+  "target": [
+    {"ref": [1, 3]}
+  ]
+}

@@ -1,0 +1,4 @@
+Move crate 19 from North loading dock to Cold storage / Bay 11.
+Move crate 20 from North loading dock to Cold storage / Bay 12.
+Move crate 21 from Inspection to Cold storage / Bay 13.
+Move crate 22 from Inspection to North loading dock.

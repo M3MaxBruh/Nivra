@@ -1,0 +1,8 @@
+{
+  "context": [
+    ["isa", "T-09", {"symbol": "sensor"}],
+    ["attr", {"ref": [0, 1]}, {"symbol": "temperature"}, ["unit", -4, {"symbol": "celsius"}]],
+    ["ask", ["lt", {"ref": [1, 3]}, ["unit", 0, {"symbol": "celsius"}]]]
+  ],
+  "target": [true]
+}
